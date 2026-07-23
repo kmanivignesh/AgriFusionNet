@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model weights (large files — use Git LFS or cloud storage)
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+*.pt
+*.pth
+
+# Pickle files (regenerate from training if needed)
+# Uncomment below if you want to exclude them:
+# *.pkl
+
+# Data directories (do not commit raw datasets)
+Small-80/
+data/
+datasets/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & outputs
+*.log
+logs/
+runs/
+
+# Streamlit cache
+.streamlit/
