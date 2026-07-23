@@ -2,7 +2,6 @@
 
 **An Attention-Enhanced Multi-Modal Fusion Framework for Paddy Leaf Disease Detection**
 
-> *Amrita Vishwa Vidyapeetham, Bengaluru — Team 19*
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-orange?logo=tensorflow)](https://www.tensorflow.org/)
@@ -239,16 +238,6 @@ Age (Min-Max scaled)                                                    │
 **Paddy Doctor Visual Image Dataset** — [IEEE DataPort](https://ieee-dataport.org/)  
 5 200 RGB images · 13 classes (**12 disease + 1 normal**) · 400 images per class · Agronomic metadata (variety + age)
 
-
----
-
-## � Author
-
-**K. Mani Vignesh**  
-Department of Computer Science and Engineering  
-Amrita School of Computing, Bengaluru  
-Amrita Vishwa Vidyapeetham, India  
-📧 bl.en.u4aie23014@bl.students.amrita.edu
 
 ---
 
